@@ -1,0 +1,16 @@
+body{
+    font-family: Verdana;
+    text-align: center;
+}
+#randomBtn {
+    margin: 10px;
+    font-size: 3em;
+    color: aliceblue;
+    background-color: forestgreen;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.25s;
+}
+#randomBtn:hover {
+    background-color: rgb(3, 52, 3);
+}
